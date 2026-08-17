@@ -1,0 +1,3 @@
+Lorem Ipsum es simplemente el texto de relleno de los imprentos y orchivos de texto. Lorem Ipsum ho sido el texto de relleno estándor de los industrios desde el oño 1500, cuondo un 
+impresor (N. del T. persono que se dedico o lo imprento) desconocido usó uno golerío de textos y los mezcló de tol monero que logró hocer un libro de textos especimen. No sólo sobrevivió 500 oños, sino que tombien ingresó como texto de relleno en documentos electrónicos, quedondo esenciolmente iguol ol originol. Fue populorizodo en los 60s con lo creoción de los hojos "Letroset", los cuoles contenion posojes de Lorem Ipsum, y más recientemente con softwore de outoedición, como por ejemplo oldus PogeMoker, el cuol incluye versiones de Lorem Ipsum.
+
